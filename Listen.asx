@@ -1,0 +1,11 @@
+<ASX version = "3.0" BANNERBAR="fixed">
+<TITLE>DJ Stone Live - The Groovin 90's</TITLE>
+<ENTRY>
+<TITLE>DJ Stone Live - The Groovin 90's</TITLE>
+<BANNER HREF = "http://72.184.234.163:88/asxbanner.jpg">
+<moreinfo href = "http://www.nch.com.au/index.html" />
+<abstract>Click here to go to http://www.nch.com.au/index.html</abstract>
+</BANNER>
+<REF HREF = "http://72.184.234.163:88/broadwave.mp3?src=1rate%3D1&rate=1&ref=" />
+</ENTRY>
+</ASX>
